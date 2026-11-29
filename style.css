@@ -123,19 +123,59 @@ footer {
     padding: 30px;
 }
 
+
 /* MOBILE DESIGN */
 
 @media (max-width: 600px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 55px 15px 45px;
+    }
+
     header h1 {
         font-size: 37px;
     }
 
+    .intro {
+        font-size: 16px;
+        padding: 0 5px;
+    }
+
+    nav {
+        padding: 15px 8px;
+    }
+
     nav a {
         display: inline-block;
-        margin: 9px;
+        margin: 7px;
+        font-size: 13px;
     }
+
     main {
-        padding: 12px;
+        width: auto;
+        max-width: 100%;
+        margin: 20px 0;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+
+    section {
+        padding: 22px 16px;
+        margin-bottom: 22px;
+        box-sizing: border-box;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    section p {
+        font-size: 16px;
     }
 
     .section-image {
@@ -144,6 +184,23 @@ footer {
 
     .hero-image {
         height: 250px;
+    }
+
+    .thesis-journal,
+    .topic-checker {
+        padding: 20px 14px;
+    }
+
+    .journal-checklist {
+        padding: 18px 12px;
+    }
+
+    .journal-notes textarea {
+        font-size: 16px;
+    }
+
+    .about-section {
+        padding: 25px 16px;
     }
 }
   
