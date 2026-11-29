@@ -156,13 +156,15 @@ footer {
         font-size: 13px;
     }
 
-    main {
-        width: auto;
-        max-width: 100%;
-        margin: 20px 0;
-        padding: 0 10px;
-        box-sizing: border-box;
-    }
+   section {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 22px 16px;
+    margin: 0 0 22px 0;
+    box-sizing: border-box;
+}
 
     section {
         padding: 22px 16px;
