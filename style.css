@@ -571,3 +571,27 @@ a:focus-visible {
     font-size: 14px;
     letter-spacing: 1px;
 }
+
+/* IMPROVED PHONE PORTRAIT WIDTH */
+
+@media screen and (max-width: 600px) {
+    main {
+        width: 100%;
+        max-width: 100%;
+        margin: 15px 0;
+        padding: 0 6px;
+        box-sizing: border-box;
+    }
+
+    section {
+        width: 100%;
+        padding: 22px 14px;
+        margin-bottom: 20px;
+        box-sizing: border-box;
+    }
+
+    .about-section {
+        padding: 22px 14px;
+    }
+}
+
