@@ -10,24 +10,489 @@
 <body>
 
     <header>
-        <p class="welcome">YOUR FRIENDLY THESIS COMPANION</p>
 
         <h1>Thesis Corner</h1>
 
-        <h2>A little guidance for the big journey.</h2>
-
-        <p class="intro">
+             
+		   <p class="intro">
             Resources, practical advice, and encouragement
             for every step of your thesis journey.
         </p>
     </header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#roadmap">The Roadmap</a>
-        <a href="#writing">Writing Tips</a>
-        <a href="#resources">Resources</a>
-    </nav>
+<nav>
+    <a href="#home">The Beginning</a>
+    <a href="#journey">Your Thesis Journey</a>
+    <a href="#survival">The Master's Survival Kit</a>
+    <a href="#library">The Research Library</a>
+    <a href="#references">References</a>
+</nav>
 
+<div class="hero-image">
+    <img src="images/homepage-library.jpg" alt="A university library with bookshelves and a warm academic atmosphere">
+</div>
+
+<main>
+
+    <section id="home" class="content-section">
+        <h2>The Beginning</h2>
+<img class="section-image" src="images/beginning-desk.jpg" alt="A study desk with books and handwritten notes">
+
+        <p>
+            Writing a Master's thesis is one of the most major turning points in postgraduate studies. It is an opportunity to explore a subject in depth, develop independent research skills and contribute to an academic discussion. Keep in mind, the process is not always easy. From choosing a suitable topic to organizing research, meeting deadlines and preparing the final submission, students often face uncertainty and challenges along the way.
+        </p>
+
+        <p>
+            Thesis Corner is designed as a digital space for Master's students who need guidance, useful resources and a little encouragement throughout this experience. It does not only function as a traditional academic handbook; it combines structured information with interactive activities and advice. Visitors can explore the different stages of thesis writing, discover research tools, and organize their progress through this website.
+        </p>
+
+        <p>
+            Whether you are beginning to develop a research question or approaching your final submission, this space aims to make the journey less difficult and more organized.
+        </p>
+<blockquote class="plato-quote">
+    <p>“The beginning is the most important part of any work.”</p>
+    <cite>— Plato, <em>The Republic</em>, Book II, 377a–b</cite>
+</blockquote>
+    </section>
+
+<section id="journey" class="content-section">
+    <h2>Your Thesis Journey</h2>
+<img class="section-image" src="images/thesis-journey.jpg" alt="An academic workspace with books and research materials">
+
+    <p>
+        Every successful research project begins with an idea. Transforming that idea into a thesis requires thorough preparation and constant modification. When you understand these stages, it can help you approach your work more confidently and avoid feeling overwhelmed by the size of the task.
+    </p>
+<div class="journey-stage">
+    <h3>01. Finding Your Topic</h3>
+
+    <p>
+        Choosing a research topic is often the first major challenge. Students should begin by identifying subjects that genuinely interest them while considering their academic relevance and viability. A topic that is too broad may become difficult to investigate, whereas an overly narrow subject may offer insufficient material for discussion. Forming a focused research question can help establish the purpose of the study. Students should consider whether relevant academic sources are available (Booth et al., 2016, pp. 74-78). They must also consider whether the chosen research can realistically be completed within the time available.
+    </p>
+</div>
+<div class="journey-stage">
+    <h3>02. Exploring the Literature</h3>
+
+    <p>
+        Once a topic has been selected, the next step is to examine existing research. A literature review involves examining books, journal articles and previous studies related to the chosen subject. Its purpose is to summarize what other researchers have written, compare ideas, discuss trends and differences, and recognize areas that may require further investigation (Department of Classics and Religious Studies, University of Ottawa, n.d.). Keeping organized notes and recording bibliographical information from the start can make the later stages of writing much easier.
+    </p>
+</div>
+<div class="journey-stage">
+    <h3>03. Building Your Research</h3>
+
+    <p>
+        A research question is the foundation of any research methodology. Students need to consider which methods are appropriate for their actual study, whether their research involves textual analysis, interviews, questionnaires or other approaches. The methodology should explain how information will be collected and analyzed and why the selected approach is suitable. A clear research plan helps sustain consistency throughout the project.
+    </p>
+</div>
+<div class="journey-stage">
+    <h3>04. Writing and Revising</h3>
+
+    <p>
+        A well-structured thesis should have a clear introduction, logically arranged chapters, and a conclusion that ties everything together. A well-organized thesis should also be structured around its main argument, with each chapter and section contributing to its development. Ideas should be arranged in a logical order that helps readers understand the connections between different parts of the research (Booth et al., 2016, pp. 180–183). Academic writing should be clear, specific and credibly referenced. Drafting and revising are equally important. The first version rarely represents the finished work. Careful editing helps improve the overall structure and remove repetition.
+    </p>
+</div>
+<div class="journey-stage">
+    <h3>05. Preparing for Submission</h3>
+
+    <p>
+        The final stage consists of checking that your thesis meets the relevant university requirements. Students should review chapter alignment, formatting, citations, references, spelling and grammar. They should also ensure that tables, figures and appendices are correctly presented. Consulting the official departmental guidelines and discussing potential issues with a supervisor can help prevent submission problems.
+    </p>
+</div>
+<div class="topic-checker">
+    <h3>Is My Topic Thesis-Worthy?</h3>
+
+    <p>
+        Not sure whether your research idea is suitable for a Master's thesis? Use this interactive checker to reflect on your topic and evaluate its strengths and weaknesses.
+    </p>
+
+<div id="topic-quiz">
+
+    <div class="quiz-progress">
+        <span id="question-counter">Question 1 of 5</span>
+
+        <div class="progress-track">
+            <div id="progress-fill"></div>
+        </div>
+    </div>
+
+    <div id="question-area"></div>
+
+    <button id="next-question" type="button" disabled>
+        Next question
+    </button>
+
+    <p id="quiz-feedback" aria-live="polite"></p>
+
+</div>
+
+</div>
+<blockquote class="editorial-quote">
+    <p>“A research journey is built one question, one discovery and one revision at a time.”</p>
+</blockquote>
+</section>
+
+<section id="survival" class="content-section">
+    <h2>The Master's Survival Kit</h2>
+<img class="section-image" src="images/survival-kit.jpg" alt="A cozy study corner with books and a warm academic atmosphere">
+
+    <p>A thesis is not only an academic responsibility; it is also a personal journey that requires a lot of perseverance. You may understand what you need to accomplish but still struggle to find the motivation or time to do it. Recognizing these difficulties is an important part of managing the research process.</p>
+<div class="survival-article">
+    <h3>01. The Procrastination Trap</h3>
+    <p>A lot of postgraduate students struggle with procrastination. Large assignments can appear intimidating, making it tempting to postpone them. One useful approach is to divide complex tasks into smaller goals. Instead of choosing to complete an entire chapter in one sitting, it is more manageable to focus on reading one article, preparing an outline or writing a single paragraph. Setting achievable targets and monitoring progress can help students manage academic procrastination (Patria &amp; Laili, 2021). Everything should be taken one step at a time.</p>
+</div>
+<div class="survival-article">
+    <h3>02. When the Words Won't Come</h3>
+    <p>Writer's block is a serious issue when people feel unable to express their ideas. Sometimes, stepping away briefly, changing the working environment or writing an imperfect first draft can help. The important thing is to remember that writing is a process. Ideas and sentences can be reorganized and improved during revision.</p>
+</div>
+<div class="survival-article">
+    <h3>03. Time Is Not Your Enemy</h3>
+    <p>Effective time management involves setting realistic goals rather than attempting to work non-stop. Creating a weekly schedule, establishing manageable deadlines and leaving sufficient time for editing can make the workload easier to control. Setting specific writing targets and maintaining regular writing habits can also support progress (Patria &amp; Laili, 2021). Students should recognize the importance of breaks, as productivity does not depend simply on the number of hours spent at a desk.</p>
+</div>
+<div class="survival-article">
+    <h3>04. The Supervisor Meeting</h3>
+    <p>Communication with a supervisor is another essential part of postgraduate research. Preparing questions before meetings, sharing progress regularly and taking notes on feedback will make discussions more productive. Feedback should be viewed as an opportunity to strengthen the research, not as a personal criticism. Students should also clarify expectations and deadlines whenever necessary. Supervisory feedback plays an important role in supporting postgraduate research students and their development (Chugh et al., 2022).</p>
+</div>
+<div class="thesis-journal">
+   
+ <h3>My Thesis Journal</h3>
+    <p>A personal space to organize your weekly goals, track your progress and keep notes throughout your thesis journey.</p>
+<div class="journal-checklist">
+    <h4>My Weekly Goals</h4>
+<div class="journal-progress">
+    <p><span id="completed-tasks">0</span> of 5 goals completed</p>
+
+    <div class="progress-track">
+        <div id="journal-progress-fill"></div>
+    </div>
+</div>
+    <label>
+        <input type="checkbox">
+        Choose or refine my research topic
+    </label>
+
+    <label>
+        <input type="checkbox">
+        Read and organize academic sources
+    </label>
+
+    <label>
+        <input type="checkbox">
+        Work on my literature review
+    </label>
+
+    <label>
+        <input type="checkbox">
+        Make progress on a thesis chapter
+    </label>
+
+    <label>
+        <input type="checkbox">
+        Review feedback from my supervisor
+    </label>
+</div>
+<div class="journal-notes">
+    <h4>My Research Notes</h4>
+    <textarea id="journal-notes" rows="5" placeholder="Write down your ideas, reminders and thoughts..."></textarea>
+</div>
+<div class="journal-deadlines">
+    <h4>My Thesis Milestones</h4>
+
+    <label for="topic-deadline">Research topic deadline</label>
+    <input type="date" id="topic-deadline">
+
+    <label for="draft-deadline">First draft deadline</label>
+    <input type="date" id="draft-deadline">
+
+    <label for="submission-deadline">Final submission deadline</label>
+    <input type="date" id="submission-deadline">
+</div>
+</div>
+<blockquote class="editorial-quote">
+    <p>“Every great journey begins with a single idea. What matters is having the courage to explore it.”</p>
+</blockquote>
+</section>
+
+<section id="library" class="content-section">
+    <h2>The Research Library</h2>
+<img class="section-image" src="images/research-library.jpg" alt="Shelves filled with academic books in a university library">
+
+    <p>Proper academic research depends on access to reliable information and appropriate research tools. Knowing where to find credible sources saves time and improves the quality of a thesis.</p>
+
+<p>The Research Library brings together useful academic platforms, university documents and writing resources in one accessible space. Platforms such as <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Google Scholar</a> and <a href="https://www.jstor.org/" target="_blank" rel="noopener noreferrer">JSTOR</a> help students discover scholarly publications and explore existing research. Other useful platforms include the <a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">Directory of Open Access Journals (DOAJ)</a> and <a href="https://core.ac.uk/" target="_blank" rel="noopener noreferrer">CORE</a>, which provide access to academic research. University library catalogs and institutional databases may also provide access to books, journals and dissertations relevant to their subjects.</p>
+
+<p>Before using any publication in academic work, students should evaluate its credibility, authorship, publication source and relevance to their research topic. Finding a source through an academic platform does not automatically mean that it is suitable for every thesis.</p>
+
+<p>An important part of this section is the university thesis-formatting guide. Requirements concerning title pages, chapter organization, referencing styles and appendices may differ between institutions and departments. Therefore, students should consult the official guidelines provided by their faculty instead of assuming that one format applies to every thesis.</p>
+
+<p>The library can also include referencing resources, academic writing guides and research-methodology materials. Organizing these resources into clearly labeled categories allows visitors to find information more easily and independently.</p>
+
+<p>In summary, the purpose of Thesis Corner is not to provide a universal formula for writing a thesis. Every research project has its own questions, requirements and challenges. It aims to offer students a starting point, academic support and resources that can accompany them throughout this journey.</p>
+</section>
+
+<section id="references" class="content-section">
+    <h2>References</h2>
+<p>Booth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., &amp; FitzGerald, W. T. (2016). <em>The craft of research</em> (4th ed.). The University of Chicago Press.
+<a href="https://doi.org/10.7208/chicago/9780226239873.001.0001" target="_blank" rel="noopener noreferrer">https://doi.org/10.7208/chicago/9780226239873.001.0001</a></p>
+
+<p>Chugh, R., Macht, S., &amp; Harreveld, B. (2022). Supervisory feedback to postgraduate research students: A literature review. <em>Assessment &amp; Evaluation in Higher Education, 47</em>(5), 683–697.
+<a href="https://doi.org/10.1080/02602938.2021.1955241" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/02602938.2021.1955241</a></p>
+
+<p>Department of Classics and Religious Studies, University of Ottawa. (n.d.). <em>Literature review – MA program</em>.
+<a href="https://www.uottawa.ca/faculty-arts/sites/g/files/bhrskd366/files/2023-08/Literature_review.pdf" target="_blank" rel="noopener noreferrer">https://www.uottawa.ca/faculty-arts/sites/g/files/bhrskd366/files/2023-08/Literature_review.pdf</a></p>
+
+<p>Patria, B., &amp; Laili, L. (2021). Writing group program reduces academic procrastination: A quasi-experimental study. <em>BMC Psychology, 9</em>, Article 157.
+<a href="https://doi.org/10.1186/s40359-021-00665-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s40359-021-00665-9</a></p>
+</section>
+
+
+<section id="image-credits" class="content-section">
+    <h2>Image Credits</h2>
+
+    <p>
+        <strong>Homepage – Students study in a beautiful, old library:</strong>
+        Zoshua Cola.
+        <a href="https://unsplash.com/photos/photo-1741707596397" target="_blank" rel="noopener noreferrer">View photograph on Unsplash</a>.
+    </p>
+
+    <p>
+        <strong>Beginning – Study desk photograph:</strong>
+        Photographer name to be confirmed.
+        <a href="https://images.unsplash.com/photo-1780246032243-3ac9620a8d4d?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" target="_blank" rel="noopener noreferrer">View photograph on Unsplash</a>.
+    </p>
+
+    <p>
+        <strong>Research Library – Library photograph:</strong>
+        Peter Herrmann.
+        <a href="https://images.unsplash.com/photo-1722182877533-7378b60bf1e8?q=80&w=807&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" target="_blank" rel="noopener noreferrer">View photograph on Unsplash</a>.
+    </p>
+
+    <p>
+        <strong>Master's Survival Kit – Study corner photograph:</strong>
+        Yen Vu.
+        <a href="https://images.unsplash.com/photo-1764096534686-68091ce5ab45?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" target="_blank" rel="noopener noreferrer">View photograph on Unsplash</a>.
+    </p>
+
+    <p>
+        <strong>Your Thesis Journey – Academic workspace photograph:</strong>
+        Clay Banks.
+        <a href="https://images.unsplash.com/photo-1576164285450-6d26c5b1a2a6?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" target="_blank" rel="noopener noreferrer">View photograph on Unsplash</a>.
+    </p>
+
+    <p>
+        All photographs sourced from Unsplash and used under the
+        <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash License</a>.
+    </p>
+</section>
+
+<section id="about" class="about-section">
+    <h2>About Thesis Corner</h2>
+
+    <p>A digital space created to support Master's students throughout their thesis journey.</p>
+
+    <p class="creator-credit">Created by Nazek Santina Jarkas · 2026</p>
+
+    <div class="feedback-area">
+        <h3>We'd Love Your Feedback!</h3>
+        <p>Did you enjoy exploring Thesis Corner? I'd love to hear your thoughts and suggestions!</p>
+
+        <a href="mailto:nazeksantinajarkas@gmail.com?subject=Thesis%20Corner%20Feedback">
+            Share Your Feedback ↗
+        </a>
+    </div>
+
+    <div class="footer-navigation">
+        <h3>Explore Thesis Corner</h3>
+
+        <a href="#home">The Beginning</a>
+        <a href="#journey">Your Thesis Journey</a>
+        <a href="#survival">The Master's Survival Kit</a>
+        <a href="#library">The Research Library</a>
+    </div>
+
+    <a class="back-to-top" href="#top">Back to Top ↑</a>
+</section>
+
+</main>
+
+<script>
+const questions = [
+    {
+        question: "Is your topic connected to your academic field?",
+        help: "Think about how your research idea relates to your Master's subject.",
+        answers: ["Yes, definitely", "Somewhat", "Not yet"]
+    },
+    {
+        question: "Is your research question clear and focused?",
+        help: "Can you explain what you want to investigate?",
+        answers: ["Yes, definitely", "Somewhat", "Not yet"]
+    },
+    {
+        question: "Can you find enough academic sources?",
+        help: "Consider books, journal articles and other reliable research.",
+        answers: ["Yes, definitely", "Somewhat", "Not yet"]
+    },
+    {
+        question: "Is your topic realistic within your available time?",
+        help: "Think about your deadlines, workload and access to information.",
+        answers: ["Yes, definitely", "Somewhat", "Not yet"]
+    },
+    {
+        question: "Does your topic offer something worth investigating?",
+        help: "Consider whether there is an interesting question, problem or perspective to explore.",
+        answers: ["Yes, definitely", "Somewhat", "Not yet"]
+    }
+];
+
+let currentQuestion = 0;
+let userAnswers = [];
+
+function showQuestion() {
+    const question = questions[currentQuestion];
+
+    document.getElementById("question-counter").textContent =
+        `Question ${currentQuestion + 1} of ${questions.length}`;
+
+    document.getElementById("question-area").innerHTML = `
+        <h4>${question.question}</h4>
+        <p>${question.help}</p>
+        ${question.answers.map(answer => `
+            <label>
+                <input type="radio" name="quiz-answer" value="${answer}">
+                ${answer}
+            </label>
+        `).join("<br>")}
+    `;
+
+    document.getElementById("next-question").disabled = true;
+document.getElementById("next-question").textContent =
+    currentQuestion === questions.length - 1 ? "See my results" : "Next question";
+
+    document.getElementById("progress-fill").style.width =
+        `${((currentQuestion + 1) / questions.length) * 100}%`;
+}
+
+
+document.getElementById("question-area").addEventListener("change", function() {
+    const selectedAnswer = document.querySelector('input[name="quiz-answer"]:checked');
+
+    if (selectedAnswer) {
+        userAnswers[currentQuestion] = selectedAnswer.value;
+        document.getElementById("next-question").disabled = false;
+    }
+});
+
+
+function showResults() {
+    const yesCount = userAnswers.filter(answer => answer === "Yes, definitely").length;
+    const somewhatCount = userAnswers.filter(answer => answer === "Somewhat").length;
+    const notYetCount = userAnswers.filter(answer => answer === "Not yet").length;
+
+    let resultTitle;
+    let resultMessage;
+
+    if (yesCount >= 4) {
+        resultTitle = "Your topic looks promising!";
+        resultMessage = "You have a strong starting point. Keep developing your research question and discuss your plans with your supervisor.";
+    } else if (notYetCount >= 3) {
+        resultTitle = "Your topic needs more development.";
+        resultMessage = "That's completely normal! Take some time to refine your research idea, explore available sources and consider what you can realistically achieve.";
+    } else {
+        resultTitle = "You're on your way!";
+        resultMessage = "Your topic has potential, but a few areas may need more attention. Review your answers and identify what you could improve before moving forward.";
+    }
+
+    document.getElementById("question-area").innerHTML = `
+        <h4>${resultTitle}</h4>
+        <p>${resultMessage}</p>
+        <p><strong>Your answers:</strong></p>
+        <p>Yes, definitely: ${yesCount}</p>
+        <p>Somewhat: ${somewhatCount}</p>
+        <p>Not yet: ${notYetCount}</p>
+        <p><em>Remember: this is a reflection tool, not an official assessment of your research topic.</em></p>
+    `;
+
+    document.getElementById("question-counter").textContent = "Quiz completed!";
+    document.getElementById("progress-fill").style.width = "100%";
+    document.getElementById("next-question").style.display = "none";
+}
+
+
+document.getElementById("next-question").addEventListener("click", function() {
+    if (currentQuestion < questions.length - 1) {
+        currentQuestion++;
+        showQuestion();
+    } else {
+        showResults();
+    }
+});
+
+
+showQuestion();
+</script>
+<script>
+const journalCheckboxes = document.querySelectorAll(
+    ".journal-checklist input[type='checkbox']"
+);
+
+function updateJournalProgress() {
+    const completed = document.querySelectorAll(
+        ".journal-checklist input[type='checkbox']:checked"
+    ).length;
+
+    const total = journalCheckboxes.length;
+
+    document.getElementById("completed-tasks").textContent = completed;
+
+    document.getElementById("journal-progress-fill").style.width =
+        `${(completed / total) * 100}%`;
+}
+
+journalCheckboxes.forEach(checkbox => {
+    checkbox.addEventListener("change", updateJournalProgress);
+});
+
+updateJournalProgress();
+</script>
+<script>
+// Save and restore weekly checklist
+const savedTasks = JSON.parse(localStorage.getItem("journalTasks")) || [];
+
+journalCheckboxes.forEach((checkbox, index) => {
+    checkbox.checked = savedTasks[index] || false;
+
+    checkbox.addEventListener("change", function() {
+        const currentTasks = Array.from(journalCheckboxes).map(item => item.checked);
+        localStorage.setItem("journalTasks", JSON.stringify(currentTasks));
+        updateJournalProgress();
+    });
+});
+
+// Save and restore research notes
+const notes = document.getElementById("journal-notes");
+
+notes.value = localStorage.getItem("journalNotes") || "";
+
+notes.addEventListener("input", function() {
+    localStorage.setItem("journalNotes", notes.value);
+});
+
+// Save and restore deadlines
+const deadlineFields = [
+    "topic-deadline",
+    "draft-deadline",
+    "submission-deadline"
+];
+
+deadlineFields.forEach(id => {
+    const field = document.getElementById(id);
+
+    field.value = localStorage.getItem(id) || "";
+
+    field.addEventListener("change", function() {
+        localStorage.setItem(id, field.value);
+    });
+});
+
+updateJournalProgress();
+</script>
 </body>
 </html>

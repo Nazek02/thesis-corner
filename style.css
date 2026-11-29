@@ -1,16 +1,17 @@
 
 @font-face {
     font-family: "UnifrakturCook";
-    src: url("fonts/UnifrakturCook-Bold.ttf") format("truetype");
-    font-weight: bold;
+    src: url("./fonts/UnifrakturCook-Bold.ttf") format("truetype");
+    font-weight: 700;
     font-style: normal;
+    font-display: block;
 }
 
 /* GENERAL WEBSITE DESIGN */
 
 body {
     margin: 0;
-    font-family: Georgia, serif;
+    font-family: "Modern No. 20", Georgia, serif;
     background-color: #14243A;
     color: #E9DFC9;
 }
@@ -18,12 +19,12 @@ body {
 /* WELCOME SECTION */
 
 header {
-    background-color: #203955;
+    background: linear-gradient(145deg, #203955, #172B43);
     text-align: center;
-    padding: 90px 20px;
-    border-bottom: 2px solid #A99570;
+    padding: 85px 20px 75px;
+    border-bottom: 1px solid #A99570;
+    position: relative;
 }
-
 .welcome {
     color: #C7B99F;
     font-size: 13px;
@@ -31,51 +32,53 @@ header {
     font-weight: bold;
 }
 
+
 header h1 {
     font-family: "UnifrakturCook", Georgia, serif;
-    font-size: 55px;
+    font-size: 72px;
     color: #F2E9D8;
-    margin: 25px 0;
+    margin: 20px 0;
     letter-spacing: 2px;
-}
-
-header h2 {
-    font-family: "Modern No. 20", Georgia, serif;
-    font-size: 27px;
-    font-weight: normal;
-    color: #E9DFC9;
-    font-style: italic;
+    font-weight: bold;
+    line-height: 1.2;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
 }
 
 .intro {
-    font-family: Georgia, serif;
-    font-size: 17px;
-    line-height: 1.8;
-    max-width: 600px;
-    margin: 25px auto 0;
+    font-family: "Modern No. 20", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 580px;
+    margin: 20px auto 0;
     color: #E9DFC9;
+    letter-spacing: 0.3px;
 }
-
 /* NAVIGATION MENU */
-
 nav {
     background-color: #101C2C;
     text-align: center;
-    padding: 23px;
+    padding: 25px 15px;
     border-bottom: 1px solid #A99570;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
+    display: inline-block;
     color: #E9DFC9;
     text-decoration: none;
-    margin: 18px;
-    font-size: 16px;
-    letter-spacing: 1px;
-    transition: color 0.3s ease;
+    margin: 8px 18px;
+    padding-bottom: 5px;
+    font-size: 14px;
+    letter-spacing: 1.2px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+    border-bottom: 1px solid transparent;
 }
 
 nav a:hover {
     color: #C5A878;
+    border-bottom: 1px solid #A99570;
 }
 
 /* MAIN CONTENT */
@@ -87,17 +90,23 @@ main {
 }
 
 section {
-    background-color: #203955;
-    padding: 35px;
-    margin-bottom: 30px;
-    border: 1px solid #A99570;
-    border-radius: 5px;
+    background: linear-gradient(145deg, #203955, #1B3049);
+    padding: 42px;
+    margin-bottom: 35px;
+    border: 1px solid rgba(169, 149, 112, 0.55);
+    border-radius: 3px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
 section h2 {
     font-family: "Modern No. 20", Georgia, serif;
     color: #F2E9D8;
-    font-size: 30px;
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(169, 149, 112, 0.6);
 }
 
 section p {
@@ -125,8 +134,383 @@ footer {
         display: inline-block;
         margin: 9px;
     }
-
     main {
         padding: 12px;
     }
+
+    .section-image {
+        max-height: 220px;
+    }
+
+    .hero-image {
+        height: 250px;
+    }
+}
+  
+/* HOMEPAGE HERO IMAGE */
+
+.hero-image {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-bottom: 1px solid #A99570;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* SECTION PHOTOGRAPHS */
+
+.section-image {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 25px 0 30px;
+    border: 1px solid rgba(169, 149, 112, 0.55);
+}
+
+/* SECTION IMAGE HOVER EFFECT */
+
+.section-image {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.section-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* THESIS JOURNAL DESIGN */
+
+.thesis-journal {
+    background: #E9DFC9;
+    color: #14243A;
+    border: 2px solid #A99570;
+    padding: 40px;
+    margin-top: 50px;
+    border-radius: 4px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+.thesis-journal h3 {
+    color: #14243A;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.thesis-journal h4 {
+    color: #203955;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.thesis-journal p {
+    color: #14243A;
+    line-height: 1.8;
+}
+
+.journal-notes textarea {
+    width: 100%;
+    min-height: 280px;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #D8C49B;
+    color: #14243A;
+    border: 1px solid #A99570;
+    font-family: "Modern No. 20", Georgia, serif;
+    font-size: 17px;
+    line-height: 1.8;
+    resize: vertical;
+}
+
+.journal-deadlines input[type="date"] {
+    background-color: #D8C49B;
+    color: #14243A;
+    border: 1px solid #A99570;
+    padding: 12px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    border-radius: 3px;
+}
+
+/* WEEKLY THESIS CHECKLIST */
+
+.journal-checklist {
+    background: #F2E9D8;
+    border: 2px solid #A99570;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.journal-checklist h4 {
+    color: #14243A;
+    font-size: 24px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.journal-checklist label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #D8C49B;
+    color: #14243A;
+    padding: 17px;
+    margin: 12px 0;
+    border: 1px solid #A99570;
+    border-radius: 4px;
+    font-size: 17px;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.journal-checklist label:hover {
+    background: #CDB889;
+    transform: translateX(4px);
+}
+
+.journal-checklist input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: #203955;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+/* TOPIC CHECKER DESIGN */
+
+.topic-checker {
+    background: linear-gradient(145deg, #172B43, #101C2C);
+    border: 2px solid #A99570;
+    padding: 35px;
+    margin: 40px 0;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.topic-checker h3 {
+    color: #F2E9D8;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.topic-checker > p {
+    color: #E9DFC9;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* TOPIC CHECKER QUESTION CARD */
+
+#question-area {
+    background: #E9DFC9;
+    color: #14243A;
+    padding: 28px;
+    margin-top: 25px;
+    border: 1px solid #A99570;
+    border-radius: 4px;
+}
+
+#question-area h4 {
+    color: #14243A;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+#question-area p {
+    color: #40516A;
+    line-height: 1.7;
+}
+
+#question-area label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #D8C49B;
+    color: #14243A;
+    padding: 15px;
+    margin: 12px 0;
+    border: 1px solid #A99570;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: background 0.3s ease;
+}
+
+#question-area label:hover {
+    background: #CDB889;
+}
+
+#question-area input[type="radio"] {
+    width: 19px;
+    height: 19px;
+    accent-color: #203955;
+}
+
+/* HOMEPAGE ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header .welcome {
+    animation: fadeUp 0.8s ease both;
+}
+
+header h1 {
+    animation: fadeUp 1s ease 0.15s both;
+}
+
+header .intro {
+    animation: fadeUp 1s ease 0.3s both;
+}
+
+/* GOLD LINE UNDER THE TITLE */
+
+header h1::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 1px;
+    background: #A99570;
+    margin: 18px auto 0;
+    animation: expandLine 1s ease 0.8s forwards;
+}
+
+@keyframes expandLine {
+    to {
+        width: 150px;
+    }
+}
+
+/* GENTLE LIBRARY IMAGE REVEAL */
+
+.hero-image img {
+    animation: fadeUp 1.4s ease 0.2s both;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    header .welcome,
+    header h1,
+    header .intro,
+    header h1::after,
+    .hero-image img {
+        animation: none;
+    }
+
+    header h1::after {
+        width: 150px;
+    }
+}
+
+/* WEBSITE LINK DESIGN */
+
+a {
+    color: #D8C49B;
+    text-decoration: underline;
+    text-decoration-color: #A99570;
+    text-underline-offset: 3px;
+}
+
+a:visited {
+    color: #C5A878;
+}
+
+a:hover {
+    color: #F2E9D8;
+    text-decoration-color: #F2E9D8;
+}
+
+a:focus-visible {
+    outline: 2px solid #D8C49B;
+    outline-offset: 3px;
+}
+/* PLATO EDITORIAL QUOTE */
+
+.plato-quote {
+    border-left: 3px solid #A99570;
+    margin: 40px 0 20px;
+    padding: 20px 30px;
+    background: rgba(16, 28, 44, 0.65);
+}
+
+.plato-quote p {
+    font-family: "Modern No. 20", Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.6;
+    color: #F2E9D8;
+}
+
+.plato-quote cite {
+    display: block;
+    text-align: right;
+    color: #C7B99F;
+    font-size: 15px;
+    font-style: normal;
+}
+
+/* EDITORIAL PULL QUOTES */
+
+.editorial-quote {
+    border-left: 3px solid #A99570;
+    margin: 40px 0;
+    padding: 20px 30px;
+    background: rgba(16, 28, 44, 0.65);
+}
+
+.editorial-quote p {
+    font-family: "Modern No. 20", Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.6;
+    color: #F2E9D8;
+}
+
+/* FINAL ABOUT SECTION */
+
+.about-section {
+    border: 1px solid #A99570;
+    outline: 1px solid rgba(169, 149, 112, 0.35);
+    outline-offset: 6px;
+    padding: 45px;
+    margin-bottom: 55px;
+    text-align: center;
+    background: linear-gradient(145deg, #172B43, #101C2C);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.about-section h2 {
+    text-align: center;
+}
+
+.about-section .creator-credit {
+    color: #C7B99F;
+    font-size: 14px;
+    letter-spacing: 1px;
 }
